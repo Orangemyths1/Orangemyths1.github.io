@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leader Book Privacy Policy</title>
+<style>
+/* VOICE formal, plain memo. IDEA a printed policy sheet. PICTURE none: the text is the page.
+   COLOUR white / near-black ink, one deep teal for headings. TYPE system serif headings, sans body. LAYOUT one 680px column. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6eaeb);--mute:light-dark(#555b61,#9aa5a8);--acc:light-dark(#0b5d63,#6cc3c9);--rule:light-dark(#dde1e3,#24302f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:680px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px)}
+h1{font:600 clamp(30px,6vw,44px)/1.08 Georgia,"Times New Roman",serif;margin:0 0 8px;text-wrap:balance}
+h2{font:600 21px/1.25 Georgia,"Times New Roman",serif;color:var(--acc);margin:36px 0 8px;padding-top:18px;border-top:1px solid var(--rule)}
+p,li{overflow-wrap:anywhere} ul{padding-left:1.2em} li{margin:6px 0}
+main>p:first-of-type{color:var(--mute);font-size:15px;margin:0 0 20px}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--rule);color:var(--mute);font-size:15px}
+nav a{color:var(--acc)}
+code{font:15px ui-monospace,Menlo,monospace;background:var(--rule);padding:1px 5px;border-radius:4px}
+a{color:var(--acc)}
+</style></head><body><main>
+<h1>Leader Book — Privacy Policy</h1>
+<p><em>Last updated: 4 December 2026</em></p>
+<p>Leader Book is an offline utility for military leaders. This policy covers the Android app "Leader Book" (package <code>com.leaderbook.app</code>).</p>
+<h2>Summary</h2>
+<p>Leader Book works without a network connection. The app has no internet permission, so it cannot send your data over the network by itself. The developer runs no servers and never collects, receives, sells, shares or views your data or anyone's personal information. There are no ads, analytics, crash-reporting or tracking libraries.</p>
+<h2>Data stored on your device</h2>
+<p>Every personnel, counseling, evaluation, equipment, accountability, training and medical-readiness record you enter is stored only on this phone, encrypted with AES-256. The data key is sealed by your PIN (stretched with Argon2id) and the phone's hardware-backed Android Keystore. Optional fingerprint unlock uses Android's strong biometric system; the app never sees your fingerprint. The data is excluded from Android cloud backup and device-to-device transfer. If a scanned form contains a Social Security number, it is never saved.</p>
+<h2>Data that leaves the app only when you ask</h2>
+<p>Encrypted .lbk backups and handoffs, PDF exports (on the free edition, the first chalk of a manifest) and Pro PDF / Excel / CSV exports are created only when you tap export, and are saved or shared only to the place you pick in Android's system picker or share sheet. An exported PDF or spreadsheet is protected only if you set an export password; without one, anyone who gets the file can read it. Exports carry a small "Leader Book" footer line (Pro users can turn it off). The copied PERSTAT / muster report contains counts only, no names, and is cleared from the clipboard after 10 minutes. Call, text, email and map buttons hand a phone number, email address or street address to the app you choose; the map button asks first. The app never requests location access and keeps no location history. The Upgrade and Visit Store buttons open Google Play (or your browser if Play is not installed); Leader Book sends nothing with them.</p>
+<h2>Camera</h2>
+<p>The camera is used only when you start a scan, for a time-limited window that you confirm each time. Text is read on the phone, in memory. No photo is saved, and nothing is sent anywhere.</p>
+<h2>Permissions and why each is used</h2>
+<p>Every permission is used only on the phone; none is used to send data anywhere. CAMERA: only for the in-app scanner, requested when you first start a scan. USE_BIOMETRIC and USE_FINGERPRINT: optional fingerprint unlock through Android's strong biometric system. POST_NOTIFICATIONS: the optional daily due-date reminder, which shows counts only. HIDE_OVERLAY_WINDOWS: hides other apps' floating windows while Leader Book is open (anti-tapjacking). RECEIVE_BOOT_COMPLETED, WAKE_LOCK and FOREGROUND_SERVICE: added by Android's WorkManager so the daily reminder survives a restart; the app never runs a foreground service. BILLING: added by Google Play Billing for the optional Pro purchase, which goes through the Play Store app. The app removes internet and network-state access, storage and media, contacts, location, call log, nearby devices and the advertising ID, even if a library asks for them.</p>
+<h2>Purchases</h2>
+<p>The optional one-time Pro unlock is processed by Google Play under Google's privacy policy. The app learns only whether Pro was purchased; it never receives payment details. Refunds are handled through Google Play (see the Terms of Use).</p>
+<h2>Notifications</h2>
+<p>Daily reminders are optional, show counts only (no names), and cover only dates you entered. Turn them off in Settings at any time.</p>
+<h2>Deleting your data</h2>
+<p>Uninstalling the app, or using ALAMO (Settings → ALAMO), permanently destroys the encryption keys and all data on the phone. Deleting a member removes their record. Backup and export files you saved are yours to delete. There are no accounts, so there is no account to delete.</p>
+<h2>Your privacy rights</h2>
+<p>Depending on where you live (for example the EU or UK under the GDPR, or California and other US states with privacy laws), you may have the right to access, correct, delete or port your personal information, and to opt out of its sale or sharing. Because the developer holds none of your data, there is nothing for the developer to access, correct, export or delete on request: you can view, correct, export and delete everything yourself in the app. Leader Book never sells or shares personal information. You may contact the developer with any privacy question, and you will not be treated differently for exercising these rights.</p>
+<h2>Children</h2>
+<p>Leader Book is a professional tool for adults (18+) and is not directed to children.</p>
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version is posted at the same address with a new "Last updated" date, and the in-app copy is updated with the app.</p>
+<h2>Contact</h2>
+<p>[DEVELOPER LEGAL NAME]</p>
+<p>Email: [CONTACT EMAIL]</p>
+<p>Mail: [MAILING ADDRESS]</p>
+<footer>
+<nav aria-label="Legal pages"><a href="../terms/">Terms of Use</a></nav>
+<p>Independent utility built for military leaders. Not affiliated with, endorsed by, or sponsored by the U.S. Department of Defense or any U.S. Military Service.</p>
+<p>© 2026 [DEVELOPER LEGAL NAME]. All rights reserved.</p>
+</footer>
+</main></body></html>
